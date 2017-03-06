@@ -11,4 +11,4 @@ After complete developing on that branch, then merge that branch to ***master-de
 
 Download the environment http://pragmaticlinux.org/downloads-pragmatic-linux-server-pls/
 
-##[How to set up environment](https://github.com/AlbanMulaki/EducationKs/wiki/How-to-set-up-environment)
+##[How to set up environment](https://github.com/AlbanMulaki/LaraBit/wiki/Configure-Environment-Project)
